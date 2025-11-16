@@ -1,3 +1,7 @@
 food
 food
 food
+
+Strawberry
+Banana
+Apple
